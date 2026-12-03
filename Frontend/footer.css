@@ -1,0 +1,11 @@
+.site-footer { position:relative; min-height:120px; padding:28px 6.4%; display:flex; align-items:center; justify-content:space-between; gap:20px; border-top:1px solid var(--line); background:#040608 }
+.brand-footer { font-size:16px }
+.brand-footer .brand-mark { width:32px; height:32px; font-size:11px }
+.site-footer>p { color:#7f8998; font-size:8px; letter-spacing:.1em }
+.site-footer>div { display:flex; gap:22px; align-items:center; color:#a2acba; font-size:7px; letter-spacing:.14em; text-transform:uppercase }
+.site-footer>div a:hover { color:white }
+.home-footer { min-height:126px; padding:28px 4%; display:flex; align-items:center; justify-content:space-between; background:#030405; border-top:1px solid rgba(255,255,255,.13) }
+.home-footer>.home-wordmark { position:static; left:auto; top:auto; transform:none; text-align:left }
+.home-footer>div { display:flex; gap:24px }
+.home-footer>div a,.home-footer>span { color:#adb3bc; font-size:7px; letter-spacing:.13em; text-transform:uppercase }
+.home-footer>div a:hover { color:white }
